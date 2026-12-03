@@ -49,7 +49,6 @@
           })();
         </script>
     </#if>
-    <link rel="stylesheet" type="text/css" href="https://cloud.typography.com/6895774/6689172/css/fonts.css" />
 </head>
 
 <body class="${properties.kcBodyClass!}">
